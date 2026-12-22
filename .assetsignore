@@ -1,0 +1,37 @@
+# Fichiers de développement / configuration : à ne jamais publier comme assets
+_serve.js
+.htaccess
+_redirects
+_headers
+.assetsignore
+wrangler.jsonc
+wrangler.toml
+package.json
+package-lock.json
+node_modules/
+.wrangler/
+.git/
+.gitignore
+*.md
+
+# Stubs HTML qui masqueraient les pages du même nom (dossiers index.html)
+# sur Cloudflare (html_handling: drop-trailing-slash). Ils restent utiles
+# pour les hébergements Apache/sans redirections, mais _redirects couvre
+# déjà ces anciennes URL .html sur Workers.
+/a-propos.html
+/articles.html
+/cgv.html
+/confidentialite.html
+/contact.html
+/creation-de-site-internet-a-la-baule.html
+/expertises.html
+/mentions-legales.html
+/politique-confidentialite.html
+/projets.html
+/articles/artisan-residence-secondaire-guerande.html
+/articles/instagram-change-le-format-de-ses-publications.html
+/articles/landing-page-ou-site-internet.html
+/articles/optimiser-fiche-google-business-artisan.html
+/articles/prix-site-internet-artisan.html
+/articles/publicite-artisan.html
+/articles/site-internet-300-euros-guerande.html

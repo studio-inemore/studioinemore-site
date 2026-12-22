@@ -1,0 +1,76 @@
+# Redirections SEO — Studio Inemore
+# Hébergement Apache (ou compatible mod_rewrite).
+Options -MultiViews
+RewriteEngine On
+
+# Domaine canonique sans www
+RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L,NE]
+
+# Anciennes URLs .html et redirections
+# Les règles sans QSD conservent la query string (ex. ?q=, ?type=devis, ?subject=).
+RewriteRule ^articles\.html$ /articles [R=301,L,NC]
+RewriteRule ^contact\.html$ /contact [R=301,L,NC]
+RewriteRule ^articles[0-9a-f]{4}\.html$ /articles [R=301,L,NC]
+RewriteRule ^contact[0-9a-f]{4}\.html$ /contact [R=301,L,NC]
+RewriteRule ^articles/([a-z0-9-]+)\.html$ /articles/$1 [R=301,L,NC]
+RewriteRule ^expertises/(applications-web-mobile|e-commerce|landing-page|seo-referencement|site-multi-pages)\.html$ /services/$1 [R=301,L,NC]
+RewriteRule ^expertises/(outils-digitaux|digital)\.html$ /services/applications-web-mobile [R=301,L,NC]
+RewriteRule ^expertises/(communication|blog-editorial)\.html$ /services/seo-referencement [R=301,L,NC]
+RewriteRule ^expertises/(branding|print)\.html$ /services [R=301,L,NC]
+RewriteRule ^expertises\.html$ /services [R=301,L,NC]
+RewriteRule ^expertises/?$ /services [R=301,L,NC]
+RewriteRule ^projets/(haute-pression34|cleancar44|croisic-nett|coach-sportif)\.html$ /clients/$1 [R=301,L,NC]
+RewriteRule ^projets/couvreur44\.html$ /clients/nantes-couvreur [R=301,L,NC]
+RewriteRule ^projets/lauret-paysage\.html$ /clients/lauret [R=301,L,NC]
+RewriteRule ^projets/sylvea\.html$ /clients/sylea [R=301,L,NC]
+RewriteRule ^projets\.html$ /clients [R=301,L,NC]
+RewriteRule ^projets/?$ /clients [R=301,L,NC]
+RewriteRule ^projets/(haute-pression34|nantes-couvreur|cleancar44|croisic-nett|lauret|sylea|coach-sportif)\.html$ /clients/$1 [R=301,L,NC]
+RewriteRule ^a-propos\.html$ /a-propos [R=301,L,NC]
+RewriteRule ^applications-web-mobile\.html$ /services/applications-web-mobile [R=301,L,NC]
+RewriteRule ^articles/sujet/communication\.html$ /articles?subject=communication [R=301,L,QSD,NC]
+RewriteRule ^articles/sujet/web-design\.html$ /articles?subject=web-design [R=301,L,QSD,NC]
+RewriteRule ^artisan-residence-secondaire-guerande\.html$ /articles/artisan-residence-secondaire-guerande [R=301,L,NC]
+RewriteRule ^blog-editorial\.html$ /services/seo-referencement [R=301,L,NC]
+RewriteRule ^branding\.html$ /services [R=301,L,NC]
+RewriteRule ^cahier-des-charges(?:\.html|/)?$ /contact?type=devis [R=301,L,QSD,NC]
+RewriteRule ^cgv\.html$ /cgv [R=301,L,NC]
+RewriteRule ^cleancar44\.html$ /clients/cleancar44 [R=301,L,NC]
+RewriteRule ^coach-sportif\.html$ /clients/coach-sportif [R=301,L,NC]
+RewriteRule ^communication\.html$ /services/seo-referencement [R=301,L,NC]
+RewriteRule ^confidentialite\.html$ /politique-confidentialite [R=301,L,NC]
+RewriteRule ^couvreur44\.html$ /clients/nantes-couvreur [R=301,L,NC]
+RewriteRule ^creation-de-site-internet-a-la-baule\.html$ /creation-de-site-internet-a-la-baule [R=301,L,NC]
+RewriteRule ^croisic-nett\.html$ /clients/croisic-nett [R=301,L,NC]
+RewriteRule ^digital\.html$ /services/applications-web-mobile [R=301,L,NC]
+RewriteRule ^e-commerce\.html$ /services/e-commerce [R=301,L,NC]
+RewriteRule ^haute-pression34\.html$ /clients/haute-pression34 [R=301,L,NC]
+RewriteRule ^instagram-change-le-format-de-ses-publications/index\.html$ /articles/instagram-change-le-format-de-ses-publications [R=301,L,NC]
+RewriteRule ^landing-page-ou-site-internet\.html$ /articles/landing-page-ou-site-internet [R=301,L,NC]
+RewriteRule ^landing-page\.html$ /services/landing-page [R=301,L,NC]
+RewriteRule ^lauret-paysage\.html$ /clients/lauret [R=301,L,NC]
+RewriteRule ^mentions-legales\.html$ /mentions-legales [R=301,L,NC]
+RewriteRule ^optimiser-fiche-google-business-artisan\.html$ /articles/optimiser-fiche-google-business-artisan [R=301,L,NC]
+RewriteRule ^politique-confidentialite\.html$ /politique-confidentialite [R=301,L,NC]
+RewriteRule ^print\.html$ /services [R=301,L,NC]
+RewriteRule ^prix-site-internet-artisan\.html$ /articles/prix-site-internet-artisan [R=301,L,NC]
+RewriteRule ^publicite-artisan\.html$ /articles/publicite-artisan [R=301,L,NC]
+RewriteRule ^seo-referencement\.html$ /services/seo-referencement [R=301,L,NC]
+RewriteRule ^site-multi-pages\.html$ /services/site-multi-pages [R=301,L,NC]
+RewriteRule ^sujet/communication\.html$ /articles?subject=communication [R=301,L,QSD,NC]
+RewriteRule ^sujet/web-design\.html$ /articles?subject=web-design [R=301,L,QSD,NC]
+RewriteRule ^sylvea\.html$ /clients/sylea [R=301,L,NC]
+RewriteRule ^sujet/(communication|web-design)\.html$ /articles?subject=$1 [R=301,L,QSD,NC]
+RewriteRule ^articles/sujet/(communication|web-design)\.html$ /articles?subject=$1 [R=301,L,QSD,NC]
+RewriteRule ^instagram-change-le-format-de-ses-publications/?$ /articles/instagram-change-le-format-de-ses-publications [R=301,L,NC]
+RewriteRule ^instagram-change-le-format-de-ses-publications/index\.html$ /articles/instagram-change-le-format-de-ses-publications [R=301,L,NC]
+
+# URLs propres : /dossier/index.html -> /dossier
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ / [R=301,L,NE]
+RewriteCond %{THE_REQUEST} \s/+([^\s?]*)/index\.html[\s?] [NC]
+RewriteRule ^(.+)/index\.html$ /$1 [R=301,L,NE]
+
+# Page 404 personnalisée (facultatif : décommenter si un fichier 404.html est ajouté)
+# ErrorDocument 404 /404.html

@@ -1,0 +1,16 @@
+# En-têtes HTTP servis par Cloudflare Workers Static Assets
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
+# Assets fingerprintés (CSS, JS, polices, grain) : cache long
+/build/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Images et médias
+/images/*
+  Cache-Control: public, max-age=604800
+
+/storage/*
+  Cache-Control: public, max-age=604800

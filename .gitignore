@@ -1,0 +1,9 @@
+# Développement local
+.wrangler/
+node_modules/
+_serve.js
+
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
