@@ -114,13 +114,44 @@
             ],
             "hasOfferCatalog": {
                 "@type": "OfferCatalog",
-                "name": "Expertises",
+                "name": "Expertises et tarifs (HT, en euros)",
                 "itemListElement": [
                     {
                         "@type": "Offer",
+                        "name": "Landing page Essentiel",
+                        "price": "2490",
+                        "priceCurrency": "EUR",
                         "itemOffered": {
                             "@type": "Service",
-                            "name": "Site Vitrine",
+                            "name": "Landing page sur-mesure",
+                            "url": "https://studioinemore.fr/services/landing-page",
+                            "provider": {
+                                "@id": "https://studioinemore.fr/#studio-inemore"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "name": "Site multi-pages Essentiel",
+                        "price": "4390",
+                        "priceCurrency": "EUR",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Site internet multi-pages",
+                            "url": "https://studioinemore.fr/services/site-multi-pages",
+                            "provider": {
+                                "@id": "https://studioinemore.fr/#studio-inemore"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "Offer",
+                        "name": "Boutique en ligne Shopify",
+                        "price": "4490",
+                        "priceCurrency": "EUR",
+                        "itemOffered": {
+                            "@type": "Service",
+                            "name": "Création de boutique en ligne",
                             "url": "https://studioinemore.fr/services",
                             "provider": {
                                 "@id": "https://studioinemore.fr/#studio-inemore"
@@ -129,10 +160,14 @@
                     },
                     {
                         "@type": "Offer",
+                        "name": "Applications web et mobiles",
+                        "price": "1290",
+                        "priceCurrency": "EUR",
+                        "description": "À partir de 1 290 € HT, puis 190 € HT par mois.",
                         "itemOffered": {
                             "@type": "Service",
-                            "name": "E-commerce",
-                            "url": "https://studioinemore.fr/services",
+                            "name": "Applications web et mobiles sur mesure",
+                            "url": "https://studioinemore.fr/services/applications-web-mobile",
                             "provider": {
                                 "@id": "https://studioinemore.fr/#studio-inemore"
                             }
@@ -140,21 +175,14 @@
                     },
                     {
                         "@type": "Offer",
+                        "name": "Accompagnement SEO local",
+                        "price": "99",
+                        "priceCurrency": "EUR",
+                        "description": "99 € HT par mois, sans engagement long.",
                         "itemOffered": {
                             "@type": "Service",
-                            "name": "Google Ads",
-                            "url": "https://studioinemore.fr/services",
-                            "provider": {
-                                "@id": "https://studioinemore.fr/#studio-inemore"
-                            }
-                        }
-                    },
-                    {
-                        "@type": "Offer",
-                        "itemOffered": {
-                            "@type": "Service",
-                            "name": "SEO Local",
-                            "url": "https://studioinemore.fr/services",
+                            "name": "Référencement local et SEO",
+                            "url": "https://studioinemore.fr/services/seo-referencement",
                             "provider": {
                                 "@id": "https://studioinemore.fr/#studio-inemore"
                             }
@@ -964,31 +992,34 @@
                 <div class="site-header__dropdown" id="expertise-menu" data-dropdown-menu>
                     <a class="site-header__dropdown-row" href="services">
                         <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" /></svg>
-                        <span>Toutes les prestations</span>
+                        <span>Toutes mes expertises</span>
                     </a>
 
-                    <a class="site-header__dropdown-row" href="services" >
-                        <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1" /><rect x="3" y="14" width="9" height="7" rx="1" /><rect x="16" y="14" width="5" height="7" rx="1" /></svg>
-                        <span>Site Vitrine</span>
-                    </a>
-
-                    <a class="site-header__dropdown-row" href="services" >
-                        <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" /><path d="M3 6h18" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
-                        <span>E-commerce</span>
-                    </a>
-
-                    <a class="site-header__dropdown-row" href="services" >
-                        <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3Z" /><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6" /></svg>
-                        <span>Google Ads</span>
-                    </a>
-
-                    <a class="site-header__dropdown-row" href="services/seo-referencement" >
+                    <a class="site-header__dropdown-row" href="services/seo-referencement">
                         <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2" /></svg>
-                        <span>SEO Local</span>
+                        <span>SEO / référencement</span>
                     </a>
 
-                    <a class="site-header__dropdown-row" href="services" >
-                        <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 2.2a2 2 0 0 0-1.6 0L2.6 6.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0l8.6-3.9a1 1 0 0 0 0-1.8Z" /><path d="m22 12.7-9.2 4.1a2 2 0 0 1-1.6 0L2 12.7" /><path d="m22 17.7-9.2 4.1a2 2 0 0 1-1.6 0L2 17.7" /></svg>
+                    <div class="site-header__submenu-item" data-submenu>
+                        <button class="site-header__dropdown-row" type="button" aria-expanded="false" aria-controls="website-menu" data-submenu-trigger>
+                            <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M2 8h20M6 4v4M10 4v4" /></svg>
+                            <span>Web design</span>
+                            <svg class="site-header__row-arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                        </button>
+                        <div class="site-header__submenu" id="website-menu">
+                            <a class="site-header__dropdown-row" href="services/landing-page" >
+                                <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="7" rx="1" /><rect x="3" y="14" width="9" height="7" rx="1" /><rect x="16" y="14" width="5" height="7" rx="1" /></svg>
+                                <span>Landing Page</span>
+                            </a>
+                            <a class="site-header__dropdown-row" href="services/site-multi-pages" >
+                                <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.8 2.2a2 2 0 0 0-1.6 0L2.6 6.1a1 1 0 0 0 0 1.8l8.6 3.9a2 2 0 0 0 1.6 0l8.6-3.9a1 1 0 0 0 0-1.8Z" /><path d="m22 12.7-9.2 4.1a2 2 0 0 1-1.6 0L2 12.7" /><path d="m22 17.7-9.2 4.1a2 2 0 0 1-1.6 0L2 17.7" /></svg>
+                                <span>Site multi-pages</span>
+                            </a>
+                            </div>
+                    </div>
+
+                    <a class="site-header__dropdown-row" href="services/applications-web-mobile" >
+                        <svg class="site-header__row-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3" /><path d="M10 5h4M11 18h2" /></svg>
                         <span>Applications web & mobile</span>
                     </a>
                 </div>
@@ -1066,7 +1097,7 @@
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/cleancar44" aria-label="Voir le projet CleanCar44"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/cleancar44-miniature.webp" alt="Aperçu du site CleanCar44" width="720" height="450" decoding="async"></span></span></a></li>
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/croisic-nett" aria-label="Voir le projet Croisic’Nett"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/croisic-nett-miniature.webp" alt="Aperçu du site Croisic’Nett" width="720" height="450" decoding="async"></span></span></a></li>
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/lauret" aria-label="Voir le projet Lauret Paysage"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/lauret-paysage-miniature.webp" alt="Aperçu du site Lauret Paysage" width="720" height="450" decoding="async"></span></span></a></li>
-                            <li class="home-hero__project-item"><a class="home-hero__project" href="clients/sylea" aria-label="Voir le projet Sylvéa"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/sylvea-miniature.webp" alt="Aperçu du site Sylvéa" width="720" height="450" decoding="async"></span></span></a></li>
+                            <li class="home-hero__project-item"><a class="home-hero__project" href="clients/sylvea" aria-label="Voir le projet Sylvéa"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/sylvea-miniature.webp" alt="Aperçu du site Sylvéa" width="720" height="450" decoding="async"></span></span></a></li>
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/coach-sportif" aria-label="Voir le projet Coach Sportif"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/coach-sportif-miniature.webp" alt="Aperçu du site Coach Sportif" width="720" height="450" decoding="async"></span></span></a></li>
                         </ul>
                         <ul class="home-hero__projects-list" aria-hidden="true">
@@ -1075,7 +1106,7 @@
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/cleancar44" tabindex="-1"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/cleancar44-miniature.webp" alt="" width="720" height="450" decoding="async"></span></span></a></li>
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/croisic-nett" tabindex="-1"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/croisic-nett-miniature.webp" alt="" width="720" height="450" decoding="async"></span></span></a></li>
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/lauret" tabindex="-1"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/lauret-paysage-miniature.webp" alt="" width="720" height="450" decoding="async"></span></span></a></li>
-                            <li class="home-hero__project-item"><a class="home-hero__project" href="clients/sylea" tabindex="-1"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/sylvea-miniature.webp" alt="" width="720" height="450" decoding="async"></span></span></a></li>
+                            <li class="home-hero__project-item"><a class="home-hero__project" href="clients/sylvea" tabindex="-1"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/sylvea-miniature.webp" alt="" width="720" height="450" decoding="async"></span></span></a></li>
                             <li class="home-hero__project-item"><a class="home-hero__project" href="clients/coach-sportif" tabindex="-1"><span class="home-hero__project-window"><span class="home-hero__project-bar" aria-hidden="true"><i></i><i></i><i></i></span><span class="home-hero__project-shot"><img src="storage/projects/covers/720w/coach-sportif-miniature.webp" alt="" width="720" height="450" decoding="async"></span></span></a></li>
                         </ul>
                     </div>
@@ -1178,7 +1209,7 @@
                                     </div>
                                     <div class="home-introduction__stat">
                                         <dt><span data-counter aria-hidden="true">7</span><span class="sr-only">7</span></dt>
-                                        <dd>réalisations livrées</dd>
+                                        <dd>projets détaillés</dd>
                                     </div>
                                 </dl>
                             </div>
@@ -1226,7 +1257,7 @@
   </a>
 </li>
 <li class="home-selection__item is-span-3" data-reveal="project">
-  <a class="project-tile" href="clients/sylea">
+  <a class="project-tile" href="clients/sylvea">
     <picture>
       <img class="project-tile__image" src="storage/projects/covers/1080w/sylvea-miniature.webp" srcset="storage/projects/covers/720w/sylvea-miniature.webp 720w, storage/projects/covers/1080w/sylvea-miniature.webp 1080w, storage/projects/covers/1440w/sylvea-miniature.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), min(565px, 45vw)" alt="Aperçu du site Sylvéa, paysagiste créateur de jardins à Guérande."
         style="--tile-position: 50% 50%; --tile-position-wide: 50% 50%" loading="lazy" fetchpriority="auto" decoding="async" width="1080" height="810">
@@ -1305,7 +1336,7 @@
             <a class="tag" href="contact"  aria-label="Site Vitrine : demander un devis" >
             
             <span class="services-accordion__link-labels">
-                <span data-label="Dès 390 €"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>Dès 390 €</span>
+                <span data-label="Dès 2 490 € HT"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>Dès 2 490 € HT</span>
                                     <span data-label="En savoir plus" data-open-label>En savoir plus</span>
                             </span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
@@ -1345,7 +1376,7 @@
             <a class="tag" href="contact"  aria-label="E-commerce : demander un devis" >
             
             <span class="services-accordion__link-labels">
-                <span data-label="Sur devis"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>Sur devis</span>
+                <span data-label="Dès 4 490 € HT"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg>Dès 4 490 € HT</span>
                                     <span data-label="En savoir plus" data-open-label>En savoir plus</span>
                             </span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
@@ -1385,7 +1416,7 @@
             <a class="tag" href="contact"  aria-label="Google Ads : demander un devis" >
             
             <span class="services-accordion__link-labels">
-                <span data-label="149 €/mois"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>149 €/mois</span>
+                <span data-label="149 € HT/mois"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>149 € HT/mois</span>
                                     <span data-label="En savoir plus" data-open-label>En savoir plus</span>
                             </span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
@@ -1425,7 +1456,7 @@
             <a class="tag" href="contact"  aria-label="SEO Local : demander un devis" >
             
             <span class="services-accordion__link-labels">
-                <span data-label="99 €/mois"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>99 €/mois</span>
+                <span data-label="99 € HT/mois"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>99 € HT/mois</span>
                                     <span data-label="En savoir plus" data-open-label>En savoir plus</span>
                             </span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
@@ -1465,7 +1496,7 @@
             <a class="tag" href="contact"  aria-label="Applications web & mobile : demander un devis" >
             
             <span class="services-accordion__link-labels">
-                <span data-label="Dès 1 290 €"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>Dès 1 290 €</span>
+                <span data-label="Dès 1 290 € HT"><svg class="service-price-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/><circle cx="7" cy="7" r="1.5"/></svg>Dès 1 290 € HT</span>
                                     <span data-label="En savoir plus" data-open-label>En savoir plus</span>
                             </span>
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M9 5h10v10" /></svg>
@@ -1670,7 +1701,7 @@
         <span class="article-card__copy">
             <span class="article-card__meta"><span class="article-card__meta-item">Web design</span><span class="article-card__meta-type"><span class="article-card__meta-sep"> · </span><span class="article-card__meta-item">Conseils</span></span><span class="article-card__meta-sep"> · </span><span class="article-card__meta-item">10 min</span></span>
             <h3 class="article-card__title">Site internet à 300 € à Guérande : création ou refonte 2026</h3>
-                            <span class="article-card__excerpt">Une offre de fin d’année à 300 € pour créer ou refondre votre site vitrine sur la presqu’île de Guérande : SEO local, mobile et prêt pour la recherche par IA, en 10 jours.</span>
+                            <span class="article-card__excerpt">Une offre de fin d’année à 300 € HT pour créer ou refondre votre site vitrine sur la presqu’île de Guérande : SEO local, mobile et prêt pour la recherche par IA, en 16 jours.</span>
                     </span>
     </a>
 </li>
@@ -2328,31 +2359,26 @@
                         </li>
                                     </ul>
             </nav>
-                    <nav class="site-footer__column site-footer__column--expertises" aria-label="Prestations" data-reveal="row">
-                <p class="site-footer__title">Prestations</p>
+                    <nav class="site-footer__column site-footer__column--expertises" aria-label="Expertises" data-reveal="row">
+                <p class="site-footer__title">Expertises</p>
                 <ul class="site-footer__list">
                                             <li>
-                            <a class="site-footer__link" href="services" >
-                                Site Vitrine
-                            </a>
-                        </li>
-                                            <li>
-                            <a class="site-footer__link" href="services" >
-                                E-commerce
-                            </a>
-                        </li>
-                                            <li>
-                            <a class="site-footer__link" href="services" >
-                                Google Ads
-                            </a>
-                        </li>
-                                            <li>
                             <a class="site-footer__link" href="services/seo-referencement" >
-                                SEO Local
+                                SEO / référencement
+                            </a>
+                                            </li>
+                                            <li>
+                            <a class="site-footer__link" href="services/landing-page" >
+                                Landing page
                             </a>
                         </li>
                                             <li>
-                            <a class="site-footer__link" href="services" >
+                            <a class="site-footer__link" href="services/site-multi-pages" >
+                                Site multi-pages
+                            </a>
+                        </li>
+                                            <li>
+                            <a class="site-footer__link" href="services/applications-web-mobile" >
                                 Applications web & mobile
                             </a>
                         </li>
@@ -2371,8 +2397,6 @@
                                 Demander un devis
                             </a>
                         </li>
-                                            <li>
-                            </li>
                                     </ul>
             </nav>
         
