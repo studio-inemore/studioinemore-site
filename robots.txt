@@ -19,8 +19,6 @@ User-agent: ClaudeBot
 Disallow: /
 User-agent: Diffbot
 Disallow: /
-User-agent: Google-Extended
-Disallow: /
 User-agent: GPTBot
 Disallow: /
 User-agent: omgili
