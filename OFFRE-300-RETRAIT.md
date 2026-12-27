@@ -36,5 +36,5 @@ Fichier : `articles/site-internet-300-euros-guerande/index.html`
 - `sitemap.xml` ne contient plus l’URL.
 - Aucune page réelle ne mentionne « 300 € » comme tarif en cours.
 - Les redirections `/articles/site-internet-300-euros-guerande` renvoient bien une 301 vers `/articles`.
-- Les tarifs habituels restent affichés : landing page Élan **390 € HT**, site multi-pages Présence **1 490 € HT**, e-commerce Shopify **3 490 € HT**.
+- Les tarifs habituels restent affichés : landing page Élan **390 € HT**, site multi-pages Présence **1 490 € HT**, e-commerce Shopify **1 690 € HT**.
 - Les autres pages (accueil, services, La Baule, articles prix) ne font pas référence à l’offre 300 €.
