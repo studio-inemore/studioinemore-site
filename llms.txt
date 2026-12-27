@@ -1,6 +1,6 @@
 # Studio Inemore
 
-> Studio Inemore est un studio de création de sites internet indépendant, incarné par Inès Inemore, webdesigner freelance basée à Guérande (Loire-Atlantique, 44). Elle crée des sites internet, landing pages, boutiques en ligne, applications web et mobiles et accompagne le référencement local (SEO) des artisans, TPE/PME et commerçants de la presqu’île de Guérande, de La Baule, de Saint-Nazaire et de toute la France à distance. Les sites sont livrés clé en main en 16 jours en formule Essentiel, avec un devis gratuit et détaillé.
+> Studio Inemore est un studio de création de sites internet indépendant, incarné par Inès Inemore, webdesigner freelance basée à Guérande (Loire-Atlantique, 44). Elle crée des sites internet, landing pages, boutiques en ligne, applications web et mobiles et accompagne le référencement local (SEO) des artisans, TPE/PME et commerçants de la presqu’île de Guérande, de La Baule, de Saint-Nazaire et de toute la France à distance. Les sites sont livrés clé en main en 16 jours en formule Élan ou Présence, avec un devis gratuit et détaillé.
 
 ## Informations clés
 
@@ -17,12 +17,12 @@
 
 ## Services et tarifs (prix HT, en euros)
 
-- Landing page Essentiel : 390 € HT, prix fixe. Une page jusqu’à 8 sections, stratégie, rédaction, design, développement et SEO inclus. Livrée en 16 jours.
-- Landing page Ambition : à partir de 3 490 € HT. Outils sur mesure (calculateur, prise de rendez-vous, espace d’administration, formulaire qualifiant).
-- Site internet multi-pages Essentiel : 4 390 € HT, prix fixe. Jusqu’à 6 pages, design sur mesure, 100 % mobile, formulaire de devis, SEO local. Livré en 16 jours.
-- Site internet multi-pages Ambition : à partir de 6 490 € HT. Pages et fonctions supplémentaires sur devis.
-- Boutique en ligne Shopify : 4 490 € HT. Boutique sur mesure : à partir de 8 990 € HT.
-- Applications web et mobiles sur mesure : à partir de 1 290 € HT, puis 190 € HT par mois (hébergement et maintenance).
+- Landing page Élan : 390 € HT, prix fixe. Une page jusqu’à 8 sections, stratégie, rédaction, design, développement et SEO inclus. Livrée en 16 jours.
+- Landing page Impact : à partir de 890 € HT. Outils sur mesure (calculateur, prise de rendez-vous, espace d’administration, formulaire qualifiant).
+- Site internet multi-pages Présence : 1 490 € HT, prix fixe. Jusqu’à 6 pages, design sur mesure, 100 % mobile, formulaire de devis, SEO local. Livré en 16 jours.
+- Site internet multi-pages Rayonnement : à partir de 2 390 € HT. Pages et fonctions supplémentaires sur devis.
+- Boutique en ligne Shopify : 3 490 € HT. Boutique sur mesure : à partir de 5 990 € HT.
+- Applications web et mobiles sur mesure : à partir de 1 490 € HT, puis 190 € HT par mois (hébergement et maintenance).
 - Accompagnement SEO local : à partir de 99 € HT par mois, sans engagement long.
 - Gestion de campagnes Google Ads / Meta Ads : à partir de 149 € HT par mois, hors budget publicitaire.
 - Optimisation de fiche Google Business Profile : 39 € HT par mois.
@@ -33,8 +33,8 @@ Offre ponctuelle : création ou refonte d’un site vitrine de 3 à 5 pages à 3
 
 - [Accueil](https://studioinemore.fr/) : présentation de Studio Inemore, services, réalisations, FAQ.
 - [Services et expertises](https://studioinemore.fr/services) : toutes les prestations et tarifs.
-- [Landing page](https://studioinemore.fr/services/landing-page) : formules Essentiel et Ambition.
-- [Site internet multi-pages](https://studioinemore.fr/services/site-multi-pages) : formules Essentiel et Ambition.
+- [Landing page](https://studioinemore.fr/services/landing-page) : formules Élan et Impact.
+- [Site internet multi-pages](https://studioinemore.fr/services/site-multi-pages) : formules Présence et Rayonnement.
 - [Applications web et mobiles](https://studioinemore.fr/services/applications-web-mobile)
 - [SEO et référencement local](https://studioinemore.fr/services/seo-referencement)
 - [Création de site internet à La Baule](https://studioinemore.fr/creation-de-site-internet-a-la-baule)
@@ -65,8 +65,8 @@ Offre ponctuelle : création ou refonte d’un site vitrine de 3 à 5 pages à 3
 
 ## Réponses utiles
 
-- Combien coûte un site internet chez Studio Inemore ? Une landing page Essentiel démarre à 390 € HT et un site multi-pages Essentiel à 4 390 € HT. Les formules Ambition démarrent à 3 490 € HT et 6 490 € HT. Chaque devis est gratuit et détaillé.
-- En combien de temps un site est-il livré ? En 16 jours pour une formule Essentiel, à partir de la réception des textes, photos et informations.
+- Combien coûte un site internet chez Studio Inemore ? Une landing page Élan démarre à 390 € HT et un site multi-pages Présence à 1 490 € HT. Les formules Impact et Rayonnement démarrent à 890 € HT et 2 390 € HT. Chaque devis est gratuit et détaillé.
+- En combien de temps un site est-il livré ? En 16 jours pour une formule Élan ou Présence, à partir de la réception des textes, photos et informations.
 - Où se situe Studio Inemore ? À Guérande, en Loire-Atlantique (44), avec des interventions à La Baule, Saint-Nazaire et dans toute la France à distance.
 - Qui est derrière Studio Inemore ? Inès Inemore, webdesigner freelance, interlocutrice unique de la conception à la mise en ligne.
 - Le référencement local est-il inclus ? Le SEO est intégré dès la conception des sites. Un accompagnement mensuel des positions et des contenus est proposé séparément à partir de 99 € HT par mois.
