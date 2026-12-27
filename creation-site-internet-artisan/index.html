@@ -931,20 +931,18 @@
 .art-quote__stamp::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--art-accent)}
 
 /* ── Méthode : chantier en 4 gestes (fond sombre) ── */
-.art-methode{position:relative;isolation:isolate;overflow:hidden;padding:var(--section-space) var(--art-pad);background:radial-gradient(120% 120% at 90% 0%,#2e2e68 0%,#18182f 46%,#100e0c 100%);color:#fff}
-.art-methode::before{content:"";position:absolute;inset:0;z-index:-1;background-image:url(../build/assets/grain-CS1vyMTf.webp);opacity:.12;pointer-events:none}
-.art-methode::after{content:"";position:absolute;z-index:-1;right:-12%;bottom:-46%;width:min(640px,72%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#7d7bff38 0%,transparent 70%);pointer-events:none}
-.art-methode .art-kicker{color:#b9b8c9}
-.art-methode .art-kicker span{background:#ffffff14;color:#c3c0ff}
-.art-methode .art-title{color:#fff}
-.art-methode .art-title em{color:#c3c0ff}
-.art-methode .art-lead{color:#c9c8d4;max-width:58ch}
-.art-etapes{display:grid;margin-top:clamp(34px,4vw,52px);border-top:1px solid #ffffff29}
-.art-etape{display:grid;grid-template-columns:86px minmax(0,.9fr) minmax(0,1.1fr) auto;gap:clamp(16px,2.4vw,34px);align-items:start;padding:clamp(22px,2.5vw,30px) 0;border-bottom:1px solid #ffffff1f;position:relative}
-.art-etape__num{font-family:var(--font-display);font-size:clamp(34px,3.6vw,52px);font-weight:400;line-height:.9;letter-spacing:-.04em;color:#8f8cff}
-.art-etape h3{margin:0;font-family:var(--font-display);font-size:clamp(23px,2.2vw,30px);font-weight:500;line-height:1.05;letter-spacing:-.025em;color:#fff;text-wrap:balance}
-.art-etape p{margin:0;font-size:15px;line-height:1.6;color:#c7c6d2;max-width:52ch}
-.art-etape__time{align-self:start;padding:7px 11px;border:1px solid #ffffff2e;border-radius:999px;background:#ffffff0c;font-family:var(--font-detail);font-size:10.5px;letter-spacing:.05em;color:#e4e3f0;white-space:nowrap}
+.art-methode{padding:var(--section-space) var(--art-pad);background:#131315;color:#fff}
+.art-methode__head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.82fr);gap:clamp(24px,4vw,64px);align-items:end}
+.art-methode__label{margin:0 0 14px;font-family:var(--font-detail);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#a5a3b4}
+.art-methode .art-title{color:#fff;font-size:clamp(30px,3.2vw,46px);max-width:18ch}
+.art-methode .art-lead{color:#b9b8c3;margin:0;max-width:44ch;font-size:15.5px}
+.art-etapes{list-style:none;margin:clamp(36px,4vw,54px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid #ffffff2b}
+.art-etape{padding:22px clamp(18px,2.2vw,30px) 4px 0}
+.art-etape + .art-etape{padding-left:clamp(18px,2.2vw,30px);border-left:1px solid #ffffff1a}
+.art-etape:last-child{padding-right:0}
+.art-etape__time{display:block;font-family:var(--font-detail);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#a5a3ff}
+.art-etape h3{margin:16px 0 0;font-family:var(--font-display);font-size:clamp(21px,1.8vw,25px);font-weight:500;line-height:1.12;letter-spacing:-.02em;color:#fff;text-wrap:balance}
+.art-etape p{margin:12px 0 0;font-size:14.5px;line-height:1.6;color:#b9b8c3}
 
 /* ── Réalisations ── */
 .art-projets__head{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;flex-wrap:wrap}
@@ -1018,7 +1016,13 @@
 
 /* ── Responsive ── */
 @media (max-width:1024px){
-  .art-hero__grid,.art-constat__grid,.art-devis__grid,.art-faq__grid,.art-cta__grid{grid-template-columns:1fr}
+  .art-hero__grid,.art-constat__grid,.art-devis__grid,.art-faq__grid,.art-cta__grid,.art-methode__head{grid-template-columns:1fr}
+  .art-methode__head{align-items:start}
+  .art-etapes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .art-etape,.art-etape:last-child{padding:22px 24px 26px 0}
+  .art-etape + .art-etape{padding-left:0;border-left:0}
+  .art-etape:nth-child(even){padding-left:24px;padding-right:0;border-left:1px solid #ffffff1a}
+  .art-etape:nth-child(n+3){border-top:1px solid #ffffff1a}
   .art-fiche{max-width:560px}
   .art-pieces{grid-template-columns:repeat(2,minmax(0,1fr))}
   .art-piece--photos{grid-column:span 2}
@@ -1028,10 +1032,6 @@
   .art-faq__aside .art-lead{max-width:56ch}
 }
 @media (max-width:860px){
-  .art-etape{grid-template-columns:60px minmax(0,1fr);gap:12px 16px}
-  .art-etape__num{grid-row:span 2}
-  .art-etape p{grid-column:2}
-  .art-etape__time{grid-column:2;justify-self:start}
   .art-projets__grid{grid-template-columns:1fr;grid-template-rows:auto}
   .art-projet--large{grid-row:auto}
   .art-projet:not(.art-projet--large){grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
@@ -1053,8 +1053,10 @@
   .art-quote__row{grid-template-columns:1fr}
   .art-quote__price small{text-align:left}
   .art-quote__total{flex-direction:column;align-items:flex-start;gap:8px}
-  .art-etape{grid-template-columns:44px minmax(0,1fr)}
-  .art-etape__num{font-size:34px}
+  .art-etapes{grid-template-columns:1fr}
+  .art-etape,.art-etape:last-child{padding:22px 0 24px}
+  .art-etape:nth-child(even){padding-left:0;border-left:0}
+  .art-etape + .art-etape{border-top:1px solid #ffffff1a}
   .art-projet:not(.art-projet--large){grid-template-columns:1fr}
   .art-projet:not(.art-projet--large) .art-projet__media img{aspect-ratio:16/10;min-height:0}
   .art-faq__item summary{grid-template-columns:32px minmax(0,1fr) 22px;gap:9px;padding:18px 0}
@@ -1423,36 +1425,36 @@
 
             <section class="art-methode" aria-labelledby="art-methode-title">
                 <div class="art-wrap">
-                    <p class="art-kicker"><span>04</span> La méthode</p>
-                    <h2 class="art-title" id="art-methode-title">Le chantier se déroule en <em>quatre gestes.</em></h2>
-                    <p class="art-lead">Vous n’avez pas besoin de connaître le vocabulaire du web. Vous décrivez votre métier, je m’occupe de la structure, des textes, du design et de la mise en ligne.</p>
-
-                    <div class="art-etapes">
-                        <article class="art-etape" data-reveal="row">
-                            <span class="art-etape__num" aria-hidden="true">01</span>
-                            <h3>On prend les mesures</h3>
-                            <p>Un échange de 30 minutes pour comprendre votre activité, vos clients, votre zone et ce qui vous amène le plus de demandes aujourd’hui. Vous repartez avec une trame claire, même si le projet s’arrête là.</p>
-                            <span class="art-etape__time">Jour 0</span>
-                        </article>
-                        <article class="art-etape" data-reveal="row">
-                            <span class="art-etape__num" aria-hidden="true">02</span>
-                            <h3>On dessine et on écrit</h3>
-                            <p>Je rédige les textes et pose l’arborescence : pages métiers, réalisations, zone d’intervention, preuves et formulaire. Vous validez le contenu avant que je passe à la fabrication.</p>
-                            <span class="art-etape__time">J+1 → J+4</span>
-                        </article>
-                        <article class="art-etape" data-reveal="row">
-                            <span class="art-etape__num" aria-hidden="true">03</span>
-                            <h3>On fabrique</h3>
-                            <p>Design sur mesure à votre image, développement mobile-first, SEO local et connexions utiles : bouton d’appel, demande de devis, lien avec votre fiche Google Business Profile.</p>
-                            <span class="art-etape__time">J+5 → J+14</span>
-                        </article>
-                        <article class="art-etape" data-reveal="row">
-                            <span class="art-etape__num" aria-hidden="true">04</span>
-                            <h3>On livre et on passe le relais</h3>
-                            <p>Mise en ligne, vérification sur téléphone, prise en main pour modifier vos textes et photos. Vous repartez autonome, avec un site qui vous appartient et une interlocutrice joignable.</p>
-                            <span class="art-etape__time">J+16</span>
-                        </article>
+                    <div class="art-methode__head">
+                        <div>
+                            <p class="art-methode__label">La méthode</p>
+                            <h2 class="art-title" id="art-methode-title">Le chantier se déroule en quatre gestes.</h2>
+                        </div>
+                        <p class="art-lead">Vous décrivez votre métier. Je m’occupe du reste&nbsp;: structure, textes, design et mise en ligne.</p>
                     </div>
+
+                    <ol class="art-etapes">
+                        <li class="art-etape" data-reveal="row">
+                            <span class="art-etape__time">Jour 0</span>
+                            <h3>On prend les mesures</h3>
+                            <p>30 minutes au téléphone ou autour d’un café pour comprendre votre activité, vos clients et ce que vous voulez montrer.</p>
+                        </li>
+                        <li class="art-etape" data-reveal="row">
+                            <span class="art-etape__time">J+1 → J+4</span>
+                            <h3>On écrit et on dessine</h3>
+                            <p>Je rédige les textes et pose les pages. Vous relisez, vous validez. Rien ne part sans votre accord.</p>
+                        </li>
+                        <li class="art-etape" data-reveal="row">
+                            <span class="art-etape__time">J+5 → J+14</span>
+                            <h3>On fabrique</h3>
+                            <p>Design, développement, référencement local, formulaire et bouton d’appel. Le site se construit sur votre téléphone comme sur un ordinateur.</p>
+                        </li>
+                        <li class="art-etape" data-reveal="row">
+                            <span class="art-etape__time">J+16</span>
+                            <h3>On livre</h3>
+                            <p>Mise en ligne, prise en main et accès remis. Vous modifiez vos textes et photos, et vous m’appelez si besoin.</p>
+                        </li>
+                    </ol>
                 </div>
             </section>
 
