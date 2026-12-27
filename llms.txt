@@ -1,11 +1,11 @@
 # Studio Inemore
 
-> Studio Inemore est un studio de création de sites internet indépendant, incarné par Inès Moreau, webdesigner freelance basée à Guérande (Loire-Atlantique, 44). Elle crée des sites internet, landing pages, boutiques en ligne, applications web et mobiles et accompagne le référencement local (SEO) des artisans, TPE/PME et commerçants de la presqu’île de Guérande, de La Baule, de Saint-Nazaire et de toute la France à distance. Les sites sont livrés clé en main en 16 jours en formule Essentiel, avec un devis gratuit et détaillé.
+> Studio Inemore est un studio de création de sites internet indépendant, incarné par Inès Inemore, webdesigner freelance basée à Guérande (Loire-Atlantique, 44). Elle crée des sites internet, landing pages, boutiques en ligne, applications web et mobiles et accompagne le référencement local (SEO) des artisans, TPE/PME et commerçants de la presqu’île de Guérande, de La Baule, de Saint-Nazaire et de toute la France à distance. Les sites sont livrés clé en main en 16 jours en formule Essentiel, avec un devis gratuit et détaillé.
 
 ## Informations clés
 
 - Nom : Studio Inemore
-- Fondatrice : Inès Moreau, webdesigner et créatrice de sites internet
+- Fondatrice : Inès Inemore, webdesigner et créatrice de sites internet
 - Localisation : Guérande (44), Pays de la Loire, France
 - Zone d’intervention : Guérande, La Baule, Pornichet, Le Pouliguen, Le Croisic, Saint-Nazaire, presqu’île guérandaise, Pays de la Loire, Bretagne et toute la France à distance
 - Téléphone : 07 71 08 36 79
@@ -17,7 +17,7 @@
 
 ## Services et tarifs (prix HT, en euros)
 
-- Landing page Essentiel : 2 490 € HT, prix fixe. Une page jusqu’à 8 sections, stratégie, rédaction, design, développement et SEO inclus. Livrée en 16 jours.
+- Landing page Essentiel : 390 € HT, prix fixe. Une page jusqu’à 8 sections, stratégie, rédaction, design, développement et SEO inclus. Livrée en 16 jours.
 - Landing page Ambition : à partir de 3 490 € HT. Outils sur mesure (calculateur, prise de rendez-vous, espace d’administration, formulaire qualifiant).
 - Site internet multi-pages Essentiel : 4 390 € HT, prix fixe. Jusqu’à 6 pages, design sur mesure, 100 % mobile, formulaire de devis, SEO local. Livré en 16 jours.
 - Site internet multi-pages Ambition : à partir de 6 490 € HT. Pages et fonctions supplémentaires sur devis.
@@ -39,7 +39,7 @@ Offre ponctuelle : création ou refonte d’un site vitrine de 3 à 5 pages à 3
 - [SEO et référencement local](https://studioinemore.fr/services/seo-referencement)
 - [Création de site internet à La Baule](https://studioinemore.fr/creation-de-site-internet-a-la-baule)
 - [Réalisations et études de cas](https://studioinemore.fr/clients)
-- [À propos d’Inès Moreau](https://studioinemore.fr/a-propos)
+- [À propos d’Inès Inemore](https://studioinemore.fr/a-propos)
 - [Contact et devis gratuit](https://studioinemore.fr/contact)
 - [FAQ de l’accueil](https://studioinemore.fr/#faq)
 
@@ -65,10 +65,10 @@ Offre ponctuelle : création ou refonte d’un site vitrine de 3 à 5 pages à 3
 
 ## Réponses utiles
 
-- Combien coûte un site internet chez Studio Inemore ? Une landing page Essentiel démarre à 2 490 € HT et un site multi-pages Essentiel à 4 390 € HT. Les formules Ambition démarrent à 3 490 € HT et 6 490 € HT. Chaque devis est gratuit et détaillé.
+- Combien coûte un site internet chez Studio Inemore ? Une landing page Essentiel démarre à 390 € HT et un site multi-pages Essentiel à 4 390 € HT. Les formules Ambition démarrent à 3 490 € HT et 6 490 € HT. Chaque devis est gratuit et détaillé.
 - En combien de temps un site est-il livré ? En 16 jours pour une formule Essentiel, à partir de la réception des textes, photos et informations.
 - Où se situe Studio Inemore ? À Guérande, en Loire-Atlantique (44), avec des interventions à La Baule, Saint-Nazaire et dans toute la France à distance.
-- Qui est derrière Studio Inemore ? Inès Moreau, webdesigner freelance, interlocutrice unique de la conception à la mise en ligne.
+- Qui est derrière Studio Inemore ? Inès Inemore, webdesigner freelance, interlocutrice unique de la conception à la mise en ligne.
 - Le référencement local est-il inclus ? Le SEO est intégré dès la conception des sites. Un accompagnement mensuel des positions et des contenus est proposé séparément à partir de 99 € HT par mois.
 
 ## Fichiers et index
