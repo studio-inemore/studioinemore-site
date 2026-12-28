@@ -2011,7 +2011,7 @@
                 .site-contact__reply-text span{display:block;margin-top:2px;font-size:12.5px;color:#c2c0bc}
 
                 /* Carte formulaire */
-                .qc-form{position:relative;background:#fff;color:var(--ink);border-radius:24px;padding:clamp(24px,2.6vw,34px);box-shadow:0 60px 100px -50px #000000b8}
+                .qc-form{position:relative;background:#fff;color:var(--ink);border-radius:24px;padding:clamp(24px,2.6vw,34px)}
                 .qc-form__head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
                 .qc-form__step-badge{padding:5px 11px;border:1px solid #dedbf9;border-radius:999px;background:#f4f3ff;font-size:11px;font-weight:600;color:#4b49b8;white-space:nowrap}
                 .qc-form__question{margin:0;font-family:var(--font-display);font-size:clamp(19px,1.7vw,22px);font-weight:500;letter-spacing:-.02em;color:var(--ink);line-height:1.15;text-wrap:balance}
@@ -2028,7 +2028,7 @@
                 .qc-option__arrow{width:18px;height:18px;flex:none;fill:none;stroke:var(--ink-meta);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:stroke .22s ease,transform .22s ease}
                 .qc-option input:checked ~ .qc-option__radio{border-color:var(--orange)}
                 .qc-option input:checked ~ .qc-option__radio:after{transform:scale(1)}
-                .qc-option:has(input:checked){border-color:var(--orange);background:#f7f6ff;box-shadow:0 18px 34px -26px #5c5cd6}
+                .qc-option:has(input:checked){border-color:var(--orange);background:#f7f6ff}
                 .qc-option:has(input:checked) .qc-option__arrow{stroke:var(--orange);transform:translateX(2px)}
                 .qc-option input:focus-visible ~ .qc-option__radio{outline:2px solid var(--orange);outline-offset:2px}
 
@@ -2054,9 +2054,9 @@
                 .qc-form__back{appearance:none;border:0;background:transparent;color:var(--ink-muted);font-family:var(--font-text);font-size:13.5px;font-weight:500;cursor:pointer;padding:8px 4px;display:inline-flex;align-items:center;gap:6px}
                 .qc-form__back svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
                 .qc-form__back:hover{color:var(--ink)}
-                .qc-continue{appearance:none;border:0;border-radius:999px;background:var(--orange);color:#fff;font-family:var(--font-text);font-size:14.5px;font-weight:600;padding:14px 26px;cursor:pointer;display:inline-flex;align-items:center;gap:9px;box-shadow:0 20px 34px -20px #5c5cd6cc;transition:background-color .22s ease,transform .22s ease,box-shadow .22s ease}
+                .qc-continue{appearance:none;border:0;border-radius:999px;background:var(--orange);color:#fff;font-family:var(--font-text);font-size:14.5px;font-weight:600;padding:14px 26px;cursor:pointer;display:inline-flex;align-items:center;gap:9px;transition:background-color .22s ease,transform .22s ease,box-shadow .22s ease}
                 .qc-continue svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .22s ease}
-                .qc-continue:hover{background:#4b4bc0;box-shadow:0 24px 40px -20px #5c5cd6e6}
+                .qc-continue:hover{background:#4b4bc0;}
                 .qc-continue:hover svg{transform:translateX(3px)}
                 .qc-continue:disabled{opacity:.55;cursor:not-allowed;box-shadow:none}
                 .qc-form__status{margin:14px 0 0;font-size:13px;line-height:1.45}
@@ -2068,7 +2068,7 @@
                 @keyframes qc-step-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
                 .qc-success{text-align:center;padding:14px 4px}
-                .qc-success__mark{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(140deg,#8f8cff,#5c5cd6);color:#fff;box-shadow:0 18px 30px -18px #8f8cff}
+                .qc-success__mark{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 16px;border-radius:50%;background:linear-gradient(140deg,#8f8cff,#5c5cd6);color:#fff}
                 .qc-success__mark svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
                 .qc-success h3{margin:0;font-family:var(--font-display);font-size:clamp(22px,2vw,26px);font-weight:500;letter-spacing:-.02em;color:var(--ink)}
                 .qc-success p{margin:10px 0 0;font-size:14px;line-height:1.55;color:var(--ink-muted)}
