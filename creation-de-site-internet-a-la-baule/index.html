@@ -1706,8 +1706,8 @@
                 .qc-option{position:relative;display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid #e6e3dd;border-radius:14px;background:#fff;cursor:pointer;transition:border-color .22s ease,background-color .22s ease,box-shadow .22s ease}
                 .qc-option:hover{border-color:#c3c0ff;background:#fbfaff}
                 .qc-option input{position:absolute;opacity:0;pointer-events:none}
-                .qc-option__radio{width:20px;height:20px;flex:none;border:1.6px solid #cfcdc8;border-radius:50%;display:grid;place-items:center;transition:border-color .22s ease}
-                .qc-option__radio:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--orange);transform:scale(0);transition:transform .22s cubic-bezier(.2,.7,.2,1)}
+                .qc-option__radio{position:relative;width:20px;height:20px;flex:none;border:1.6px solid #cfcdc8;border-radius:50%;display:block;transition:border-color .22s ease}
+                .qc-option__radio:after{content:"";position:absolute;inset:0;margin:auto;width:9px;height:9px;border-radius:50%;background:var(--orange);transform:scale(0);transition:transform .22s cubic-bezier(.2,.7,.2,1)}
                 .qc-option__body{flex:1;min-width:0}
                 .qc-option__title{display:block;font-size:15.5px;font-weight:600;color:var(--ink);line-height:1.2}
                 .qc-option__desc{display:block;margin-top:3px;font-size:12.5px;color:var(--ink-muted);line-height:1.4}
