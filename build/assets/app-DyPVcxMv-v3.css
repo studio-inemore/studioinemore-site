@@ -95,3 +95,28 @@ h2 .site-cta__strong {
   .site-cta:not(.site-contact) .site-cta__panel{padding:24px 20px;border-radius:20px}
   .site-cta:not(.site-contact) .site-cta__direct{padding:0 16px}
 }
+
+/* Sous-titres sous les H2 : taille de police unique sur tout le site */
+.home-testimonials__intro,
+.home-introduction__summary,
+.home-selection__intro,
+.home-expertise__intro,
+.avis-band__lead,
+.home-faq__lead,
+.site-contact__lead,
+.lb-lead,
+.art-lead,
+.about-page__block-intro,
+.service-page__section-text,
+.expertise-ai__text,
+.expertise-method__intro,
+.service-crosslink__text,
+.site-cta__text,
+.articles-projects__intro,
+.projects-index__note,
+.projects-index__section-text,
+.contact-page__aside-lead,
+.seo-proof__copy > p:not(.seo-proof__eyebrow),
+.articles-contact p {
+  font-size: clamp(15px, 1.15vw, 17px) !important;
+}

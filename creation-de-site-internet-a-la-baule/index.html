@@ -412,11 +412,29 @@
   flex: none;
 }
 
-/* Icône à côté du prix (le span est en colonne pour le swap de libellé) */
+/* Icône à côté du prix : grille pour que le libellé caché (largeur du gras) ne s'ajoute pas à la largeur de la pastille */
 .services-accordion__link-labels > span {
-  flex-direction: row;
+  display: inline-grid;
+  grid-template-columns: auto auto;
   align-items: center;
-  gap: 6px;
+}
+.services-accordion__link-labels > span:not(:has(.service-price-icon)) {
+  grid-template-columns: auto;
+}
+.services-accordion__link-labels .service-price-icon {
+  grid-column: 1;
+  grid-row: 1;
+  margin-right: 6px;
+}
+.services-accordion__label-text,
+.services-accordion__link-labels > span::after {
+  grid-column: 2;
+  grid-row: 1;
+}
+.services-accordion__link-labels > span:not(:has(.service-price-icon)) .services-accordion__label-text,
+.services-accordion__link-labels > span:not(:has(.service-price-icon))::after {
+  grid-column: 1;
+  grid-row: 1;
 }
 
 /* Mobile : évite les textes coupés dans l'accordéon services */
