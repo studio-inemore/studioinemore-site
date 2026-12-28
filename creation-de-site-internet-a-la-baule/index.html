@@ -848,7 +848,6 @@
 .lb-step p{margin:0;color:var(--ink-muted);font-size:14.5px;line-height:1.6}
 .lb-offers__grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:clamp(28px,3.4vw,44px)}
 .lb-offer{grid-column:span 2;display:flex;flex-direction:column;border:1px solid #e6e3dd;border-radius:22px;padding:clamp(20px,2vw,28px);background:#fff}
-.lb-offer:nth-child(n+4){grid-column:span 3}
 .lb-offer__top{display:flex;align-items:center;justify-content:space-between;gap:12px}
 .lb-offer__index{font-family:var(--font-display);font-size:13px;font-weight:600;color:var(--ink-meta);letter-spacing:.06em}
 .lb-offer__price{padding:5px 11px;border-radius:999px;background:#f1f0ff;color:var(--orange);font-size:12.5px;font-weight:600;white-space:nowrap}
@@ -866,7 +865,6 @@
   .lb-method__steps{grid-template-columns:repeat(2,minmax(0,1fr))}
   .lb-offers__grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .lb-offer,.lb-offer:nth-child(n+4){grid-column:auto}
-  .lb-offer:last-child{grid-column:1/-1}
 }
 @media (max-width:640px){
   .lb-hero{padding-top:calc(60px + 34px)}
@@ -880,10 +878,14 @@
 @media (prefers-reduced-motion:reduce){
   .lb-shape{animation:none}
 }
+.lb-case{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;margin-top:24px;padding:clamp(20px,2.4vw,32px);border:1px solid var(--line-ink);border-radius:16px;background:var(--paper-quiet)}
+.lb-case__copy{max-width:65ch}
+.lb-case__title{font-family:var(--font-display);font-size:clamp(23px,2.1vw,29px);font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:8px 0 0}
+.lb-case__text{margin:10px 0 0;color:var(--ink-muted);font-size:15.5px;line-height:1.6}
 </style>
 
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","@id":"https://studioinemore.fr","name":"Studio Inemore","founder":{"@type":"Person","name":"Inès"},"description":"Création de sites internet et référencement local pour artisans et entrepreneurs, à Guérande, en Presqu'île et partout en France.","url":"https://studioinemore.fr","telephone":"+33771083679","email":"contact@studioinemore.fr","image":"https://studioinemore.fr/images/about/bannier-website.png","areaServed":["Guérande","La Baule","Le Croisic","Pornichet","Saint-Nazaire","Loire-Atlantique","France"],"address":{"@type":"PostalAddress","addressLocality":"Guérande","addressRegion":"Pays de la Loire","postalCode":"44350","addressCountry":"FR"},"sameAs":["https://www.instagram.com/studioinemore/","https://www.tiktok.com/@studio.inemore/","https://www.facebook.com/Studio.Inemore/"],"priceRange":"À partir de 390 € HT","openingHours":"Mo-Fr 09:00-18:00"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Où trouver un créateur de site internet à La Baule ?","acceptedAnswer":{"@type":"Answer","text":"Je suis créatrice de sites internet basée à Guérande, et j'accompagne les entreprises, commerçants, artisans, restaurateurs et hôteliers de La Baule, Guérande, Pornichet, Le Pouliguen et du Croisic. Travailler avec un professionnel local, c'est un échange direct, une bonne connaissance du marché et un suivi réactif."}},{"@type":"Question","name":"Combien coûte la création d'un site internet à La Baule ?","acceptedAnswer":{"@type":"Answer","text":"Le prix dépend du type de site : vitrine, e-commerce, site de réservation. Une landing page démarre à 390 € HT, un site multi-pages à 1 490 € HT et une boutique e-commerce à 1 690 € HT. Je fournis toujours un devis gratuit et détaillé, adapté à votre activité et à votre budget, sans frais cachés."}},{"@type":"Question","name":"Quel est le délai pour créer un site internet ?","acceptedAnswer":{"@type":"Answer","text":"Comptez en moyenne 16 jours pour un site vitrine, et 4 à 6 semaines pour un site e-commerce. Le délai dépend surtout de la rapidité avec laquelle vous me transmettez vos textes, photos et logo. Un planning précis vous est remis dès la validation du devis."}},{"@type":"Question","name":"Mon site sera-t-il bien référencé sur Google à La Baule ?","acceptedAnswer":{"@type":"Answer","text":"Oui, chaque site est conçu avec les bonnes pratiques SEO dès le départ : structure optimisée, vitesse de chargement, version mobile, balises et fiche Google Business Profile. L'objectif est que vos clients vous trouvent quand ils tapent « restaurant La Baule » ou « plombier La Baule ». Le référencement local est ma spécialité."}},{"@type":"Question","name":"Pourrai-je modifier mon site moi-même ?","acceptedAnswer":{"@type":"Answer","text":"Bien sûr. Je livre un site que vous pouvez modifier facilement (textes, photos, tarifs, actualités), avec une courte formation pour vous rendre autonome. Si vous préférez, je m'occupe des mises à jour à votre place, selon votre formule."}},{"@type":"Question","name":"Pourquoi choisir une créatrice de sites à La Baule plutôt qu'une grosse agence ?","acceptedAnswer":{"@type":"Answer","text":"Parce que vous avez une interlocutrice unique, qui connaît le tissu économique de la presqu'île guérandaise et ses saisons touristiques. Les tarifs sont plus accessibles, les échanges plus rapides, et je peux me déplacer pour un rendez-vous dans vos locaux."}}]},{"@type":"HowTo","name":"Comment se déroule la création de votre site internet à La Baule avec Studio Inemore","step":[{"@type":"HowToStep","name":"Prise de contact","text":"Un appel ou un message : nous cernons le besoin et vous rappelons sous 24 h ouvrées."},{"@type":"HowToStep","name":"Diagnostic","text":"Votre activité, votre zone, vos clients et ce qui coince aujourd'hui. Gratuit et sans engagement."},{"@type":"HowToStep","name":"Devis détaillé","text":"Un chiffrage clair, poste par poste, sans aucun engagement de votre part."},{"@type":"HowToStep","name":"Création & suivi","text":"Livraison commentée dans les délais annoncés, puis accompagnement si vous le souhaitez."}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Où trouver un créateur de site internet à La Baule ?","acceptedAnswer":{"@type":"Answer","text":"Je suis créatrice de sites internet basée à Guérande, et j'accompagne les entreprises, commerçants, artisans, restaurateurs et hôteliers de La Baule, Guérande, Pornichet, Le Pouliguen et du Croisic. Travailler avec un professionnel local, c'est un échange direct, une bonne connaissance du marché et un suivi réactif."}},{"@type":"Question","name":"Combien coûte la création d'un site internet à La Baule ?","acceptedAnswer":{"@type":"Answer","text":"Le prix dépend du type de site : vitrine, e-commerce, site de réservation. Une landing page démarre à 390 € HT, un site multi-pages à 1 490 € HT et une boutique e-commerce à 1 690 € HT. Je fournis toujours un devis gratuit et détaillé, adapté à votre activité et à votre budget, sans frais cachés."}},{"@type":"Question","name":"Quel est le délai pour créer un site internet ?","acceptedAnswer":{"@type":"Answer","text":"Comptez en moyenne 16 jours pour un site vitrine, et 4 à 6 semaines pour un site e-commerce. Le délai dépend surtout de la rapidité avec laquelle vous me transmettez vos textes, photos et logo. Un planning précis vous est remis dès la validation du devis."}},{"@type":"Question","name":"Mon site sera-t-il bien référencé sur Google à La Baule ?","acceptedAnswer":{"@type":"Answer","text":"Oui, chaque site est conçu avec les bonnes pratiques SEO dès le départ : structure optimisée, vitesse de chargement, version mobile, balises et fiche Google Business Profile. L'objectif est que vos clients vous trouvent quand ils tapent « restaurant La Baule » ou « plombier La Baule ». Le référencement local est ma spécialité."}},{"@type":"Question","name":"Pourrai-je modifier mon site moi-même ?","acceptedAnswer":{"@type":"Answer","text":"Bien sûr. Je livre un site que vous pouvez modifier facilement (textes, photos, tarifs, actualités), avec une courte formation pour vous rendre autonome. Si vous préférez, je m'occupe des mises à jour à votre place, selon votre formule."}},{"@type":"Question","name":"Pourquoi choisir une créatrice de sites à La Baule plutôt qu'une grosse agence ?","acceptedAnswer":{"@type":"Answer","text":"Parce que vous avez une interlocutrice unique, qui connaît le tissu économique de la presqu'île guérandaise et ses saisons touristiques. Les tarifs sont plus accessibles, les échanges plus rapides, et je peux me déplacer pour un rendez-vous dans vos locaux."}}]},{"@type":"HowTo","name":"Comment se déroule la création de votre site internet à La Baule avec Studio Inemore","step":[{"@type":"HowToStep","name":"Prise de contact","text":"Un appel ou un message : je cerne votre besoin et vous rappelle sous 24 h ouvrées."},{"@type":"HowToStep","name":"Diagnostic","text":"Votre activité, votre zone, vos clients et ce qui coince aujourd'hui. Gratuit et sans engagement."},{"@type":"HowToStep","name":"Devis détaillé","text":"Un chiffrage clair, poste par poste, sans aucun engagement de votre part."},{"@type":"HowToStep","name":"Création & suivi","text":"Livraison commentée dans les délais annoncés, puis accompagnement si vous le souhaitez."}]}]}</script>
     <style>
                                         /* Avis flux vertical infini, d'après studioinemore.fr */
                                         .avis-band{background:var(--paper);color:var(--ink);padding:var(--section-space) clamp(24px,4.5vw,72px);overflow:hidden}
@@ -1037,7 +1039,7 @@
                             <p class="lb-hero__card-eyebrow"><span class="lb-hero__card-dot" aria-hidden="true"></span>Votre interlocutrice unique</p>
                             <h2 class="lb-hero__card-title">Un site pensé pour les clients de La Baule, locaux et touristes.</h2>
                             <ul class="lb-hero__card-list">
-                                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><strong>Livré en 16 jours</strong>Site vitrine dès 390 € HT</span></li>
+                                <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><strong>Livré en 16 jours</strong>Landing page dès 390 € HT</span></li>
                                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><strong>SEO local inclus</strong>Fiche Google Business Profile optimisée</span></li>
                                 <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><strong>Réponse sous 24 h</strong>Une seule interlocutrice, basée à Guérande</span></li>
                             </ul>
@@ -1163,7 +1165,7 @@
 
                                 <h2 id="introduction-title" data-reveal="title">Studio Inemore, webdesigner freelance en Presqu’île.</h2>
 
-                                <p class="home-introduction__summary" data-reveal="text">Bonjour, moi c’est Inès, de Studio Inemore à Guérande. Ma spécialité&nbsp;: la création de sites internet pour artisans et entrepreneurs. J’optimise le SEO pour que votre site soit bien positionné dans votre zone et votre domaine. J’accompagne aussi les professionnels de toute la France. Sans agence ni de sous-traitant&nbsp;: une seule interlocutrice, qui vous répond personnellement sous 24&nbsp;h.</p>
+                                <p class="home-introduction__summary" data-reveal="text">Bonjour, moi c’est Inès, de Studio Inemore à Guérande, à quelques minutes de La Baule. Ma spécialité&nbsp;: la création de sites internet pour artisans, commerçants et entreprises de la presqu’île. J’optimise le SEO local pour que votre site soit bien positionné sur La Baule et ses communes voisines, et j’accompagne aussi les professionnels partout en France. Je travaille sans agence ni sous-traitant&nbsp;: une seule interlocutrice, qui vous répond personnellement sous 24&nbsp;h.</p>
 
                                 <ul class="home-introduction__meta" data-reveal="text" aria-label="Informations clés">
                                     <li>
@@ -1201,11 +1203,11 @@
 
                                 <dl class="home-introduction__stats" data-reveal="row" aria-label="Repères sur mon activité">
                                     <div class="home-introduction__stat">
-                                        <dt><span data-counter aria-hidden="true">16</span><span class="sr-only">16</span></dt>
+                                        <dt aria-label="16"><span data-counter aria-hidden="true">16</span></dt>
                                         <dd>jours pour livrer votre site</dd>
                                     </div>
                                     <div class="home-introduction__stat">
-                                        <dt><span data-counter aria-hidden="true">7</span><span class="sr-only">7</span></dt>
+                                        <dt aria-label="7"><span data-counter aria-hidden="true">7</span></dt>
                                         <dd>projets détaillés</dd>
                                     </div>
                                 </dl>
@@ -1290,16 +1292,16 @@
   </a>
 </li>
 <li class="home-selection__item is-span-1" data-reveal="project">
-  <a class="project-tile" href="../clients/cleancar44">
+  <a class="project-tile" href="../clients/croisic-nett">
     <picture>
-      <img class="project-tile__image" src="../storage/projects/covers/1080w/cleancar44-miniature.webp" srcset="../storage/projects/covers/720w/cleancar44-miniature.webp 720w, ../storage/projects/covers/1080w/cleancar44-miniature.webp 1080w, ../storage/projects/covers/1440w/cleancar44-miniature.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), min(1150px, 92vw)" alt="Aperçu du site CleanCar44 dédié au nettoyage automobile et covering à Nantes."
+      <img class="project-tile__image" src="../storage/projects/covers/1080w/croisic-nett-miniature.webp" srcset="../storage/projects/covers/720w/croisic-nett-miniature.webp 720w, ../storage/projects/covers/1080w/croisic-nett-miniature.webp 1080w, ../storage/projects/covers/1440w/croisic-nett-miniature.webp 1440w" sizes="(max-width: 900px) calc(100vw - 48px), min(1150px, 92vw)" alt="Aperçu du site Croisic’Nett, nettoyage et location de matériel au Croisic, avec le formulaire de réservation."
         style="--tile-position: 50% 50%; --tile-position-wide: 50% 50%" loading="lazy" fetchpriority="auto" decoding="async" width="1080" height="810">
     </picture>
     <span class="project-tile__blur" aria-hidden="true"><span></span><span></span><span></span></span>
     <span class="project-tile__footer">
       <span class="project-tile__heading">
-        <h3 class="project-tile__title">CleanCar44</h3>
-        <span class="project-tile__context">Services et nettoyage · Web design · SEO local</span>
+        <h3 class="project-tile__title">Croisic’Nett</h3>
+        <span class="project-tile__context">Nettoyage · Le Croisic · Web design · SEO local</span>
       </span>
       <span class="project-tile__rule" aria-hidden="true"></span>
       <span class="project-tile__arrow" aria-hidden="true">
@@ -1309,6 +1311,17 @@
   </a>
 </li>
 </ul>
+                        <div class="lb-case">
+                            <div class="lb-case__copy">
+                                <p class="lb-kicker">Cas local · Le Croisic, en presqu’île guérandaise</p>
+                                <h3 class="lb-case__title">Croisic’Nett : une refonte pensée pour la réservation.</h3>
+                                <p class="lb-case__text">Refonte complète du site d’une entreprise de nettoyage et de location de matériel installée au Croisic : parcours simplifié entre particuliers et professionnels, réservation en ligne, location de matériel et SEO local sur toute la presqu’île. Un cas concret pour une activité qui rayonne à proximité de La Baule.</p>
+                            </div>
+                            <a class="button button--secondary button--label-swap" href="../clients/croisic-nett">
+                                <span class="button__label">Voir le projet Croisic’Nett</span>
+                                <span class="button__label" data-label="Découvrir" aria-hidden="true"></span>
+                            </a>
+                        </div>
                     </div>
                 </section>
             </div>
@@ -1358,17 +1371,17 @@
                                 <span class="lb-offer__index">01</span>
                                 <span class="lb-offer__price">Dès 390 € HT</span>
                             </div>
-                            <h3>Site Vitrine</h3>
-                            <p>Des écosystèmes ultra-rapides pensés pour la conversion des locaux et des touristes à La Baule. Je crée bien plus que de simples vitrines : de véritables machines à transformer vos visiteurs en prospects.</p>
+                            <h3>Landing page</h3>
+                            <p>Une page unique pensée pour convertir les locaux et les touristes à La Baule : promesse claire, preuves et appel à l’action visible.</p>
                             <ul>
+                                <li>Une page jusqu’à 8 sections</li>
                                 <li>Design UX/UI sur-mesure</li>
                                 <li>Optimisation 100 % mobile</li>
-                                <li>Fondations SEO optimisées pour La Baule</li>
-                                <li>Formulaires & prise de rendez-vous</li>
+                                <li>Fondations SEO local pour La Baule</li>
                             </ul>
                             <div class="lb-offer__actions">
-                                <a class="button button--accent button--label-swap" href="../contact?type=devis">
-                                    <span class="button__label">Demander un devis</span>
+                                <a class="button button--accent button--label-swap" href="../services/landing-page">
+                                    <span class="button__label">Voir la formule</span>
                                     <span class="button__label" data-label="Parlons-en" aria-hidden="true"></span>
                                 </a>
                             </div>
@@ -1376,6 +1389,26 @@
                         <article class="lb-offer">
                             <div class="lb-offer__top">
                                 <span class="lb-offer__index">02</span>
+                                <span class="lb-offer__price">Dès 1 490 € HT</span>
+                            </div>
+                            <h3>Site multi-pages</h3>
+                            <p>Un site complet pour présenter vos services, vos réalisations et vos zones d’intervention à La Baule et dans la presqu’île, avec une page dédiée à chaque besoin.</p>
+                            <ul>
+                                <li>Jusqu’à 6 pages sur-mesure</li>
+                                <li>Design UX/UI et 100 % mobile</li>
+                                <li>Pages de zones et réalisations</li>
+                                <li>Formulaires & prise de rendez-vous</li>
+                            </ul>
+                            <div class="lb-offer__actions">
+                                <a class="button button--accent button--label-swap" href="../services/site-multi-pages">
+                                    <span class="button__label">Voir la formule</span>
+                                    <span class="button__label" data-label="Parlons-en" aria-hidden="true"></span>
+                                </a>
+                            </div>
+                        </article>
+                        <article class="lb-offer">
+                            <div class="lb-offer__top">
+                                <span class="lb-offer__index">03</span>
                                 <span class="lb-offer__price">Dès 1 690 € HT</span>
                             </div>
                             <h3>E-commerce</h3>
@@ -1395,7 +1428,7 @@
                         </article>
                         <article class="lb-offer">
                             <div class="lb-offer__top">
-                                <span class="lb-offer__index">03</span>
+                                <span class="lb-offer__index">04</span>
                                 <span class="lb-offer__price">149 € HT/mois</span>
                             </div>
                             <h3>Google Ads</h3>
@@ -1415,7 +1448,7 @@
                         </article>
                         <article class="lb-offer">
                             <div class="lb-offer__top">
-                                <span class="lb-offer__index">04</span>
+                                <span class="lb-offer__index">05</span>
                                 <span class="lb-offer__price">99 € HT/mois</span>
                             </div>
                             <h3>SEO Local</h3>
@@ -1427,15 +1460,15 @@
                                 <li>Audit technique</li>
                             </ul>
                             <div class="lb-offer__actions">
-                                <a class="button button--accent button--label-swap" href="../contact?type=devis">
-                                    <span class="button__label">Demander un devis</span>
+                                <a class="button button--accent button--label-swap" href="../services/seo-referencement">
+                                    <span class="button__label">Voir la prestation</span>
                                     <span class="button__label" data-label="Parlons-en" aria-hidden="true"></span>
                                 </a>
                             </div>
                         </article>
                         <article class="lb-offer">
                             <div class="lb-offer__top">
-                                <span class="lb-offer__index">05</span>
+                                <span class="lb-offer__index">06</span>
                                 <span class="lb-offer__price">39 € HT/mois</span>
                             </div>
                             <h3>Google Business</h3>
@@ -1466,8 +1499,8 @@
                                                 <div class="avis-band__grid">
                                                     <div class="avis-band__intro">
                                                         <span class="site-badge" data-reveal="text">Avis</span>
-                                                        <h2 class="avis-band__title" id="testimonials-title" data-reveal="title">Des résultats <span class="avis-band__accent">réels.</span></h2>
-                                                        <p class="avis-band__lead" data-reveal="text">Plus que des clients, ce sont des partenaires. Voici ce qu’ils disent de Studio Inemore.</p>
+                                                        <h2 class="avis-band__title" id="testimonials-title" data-reveal="title">Des retours réels, <span class="avis-band__accent">de la presqu’île.</span></h2>
+                                                        <p class="avis-band__lead" data-reveal="text">Des entrepreneurs de Guérande, à deux pas de La Baule, témoignent de leur collaboration avec Studio Inemore.</p>
                                                     </div>
                                                     <div class="avis-band__column" aria-label="Avis clients">
                                                         <div class="avis-band__track">
