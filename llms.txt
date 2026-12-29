@@ -35,6 +35,7 @@ Offre ponctuelle : création ou refonte d’un site vitrine de 3 à 5 pages à 3
 - [Services et expertises](https://studioinemore.fr/services) : toutes les prestations et tarifs.
 - [Landing page](https://studioinemore.fr/services/landing-page) : formules Élan et Impact.
 - [Site internet multi-pages](https://studioinemore.fr/services/site-multi-pages) : formules Présence et Rayonnement.
+- [Boutique e-commerce Shopify ou sur mesure](https://studioinemore.fr/services/e-commerce) : boutique Shopify à 1 690 € HT ou sur mesure dès 2 390 € HT.
 - [Applications web et mobiles](https://studioinemore.fr/services/applications-web-mobile)
 - [SEO et référencement local](https://studioinemore.fr/services/seo-referencement)
 - [Création de site internet pour artisan](https://studioinemore.fr/creation-site-internet-artisan) : page dédiée aux artisans (bâtiment, paysage, services) : preuves par l’image, demandes de devis, visibilité locale, tarifs Élan dès 390 € HT et Présence à 1 490 € HT, méthode en 16 jours.
@@ -76,4 +77,4 @@ Offre ponctuelle : création ou refonte d’un site vitrine de 3 à 5 pages à 3
 
 - [Sitemap](https://studioinemore.fr/sitemap.xml)
 - [Robots.txt](https://studioinemore.fr/robots.txt)
-- Dernière mise à jour : 2026-12-27
+- Dernière mise à jour : 2026-12-29

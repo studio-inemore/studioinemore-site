@@ -65,13 +65,13 @@
 /creation-de-site-internet-a-la-baule.html /creation-de-site-internet-a-la-baule 301
 /croisic-nett.html /clients/croisic-nett 301
 /digital.html /services/applications-web-mobile 301
-/e-commerce.html /services 301
+/e-commerce.html /services/e-commerce 301
 /expertises.html /services 301
 /expertises/applications-web-mobile.html /services/applications-web-mobile 301
 /expertises/blog-editorial.html /services/seo-referencement 301
 /expertises/branding.html /services 301
 /expertises/digital.html /services/applications-web-mobile 301
-/expertises/e-commerce.html /services 301
+/expertises/e-commerce.html /services/e-commerce 301
 /expertises/landing-page.html /services/landing-page 301
 /expertises/outils-digitaux.html /services/applications-web-mobile 301
 /expertises/print.html /services 301
@@ -106,10 +106,6 @@
 /clients/sylea/index.html /clients/sylvea 301
 /instagram-change-le-format-de-ses-publications /articles?subject=communication 301
 /instagram-change-le-format-de-ses-publications/ /articles?subject=communication 301
-# Page e-commerce desactivee temporairement (le fichier source est conserve)
-/services/e-commerce /services 302
-/services/e-commerce/ /services 302
-/services/e-commerce/index.html /services 302
 # Ancien article Instagram retire
 /articles/instagram-change-le-format-de-ses-publications /articles?subject=communication 301
 /articles/instagram-change-le-format-de-ses-publications/ /articles?subject=communication 301

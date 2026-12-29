@@ -17,3 +17,6 @@
         max-width: 100%;
     }
 }
+/* Titres de service longs : retour a la ligne maitrise */
+.service-page__hero.service-page__hero--compact.service-page__hero--wrap-title h1{white-space:normal;justify-self:center;width:100%;max-width:min(100%,1100px);text-wrap:balance;line-height:1.02}
+@media (width<=540px){.service-page__hero.service-page__hero--compact.service-page__hero--wrap-title #landing-page-title{white-space:normal;width:100%;max-width:100%;font-size:clamp(28px,7.8vw,34px)}}
